@@ -1,5 +1,3 @@
-[[Image(cplwght_web.png,350px,right)]]
-
 # MetUM-GOML coupling domains
 
 Several coupling domains, with accompanying MC-KPP executables and coupling-weight files, already exist on ARCHER and are ready for you to use. A coupling domain has to be defined separately at each UM horizontal resolution; not all domains listed below are available at all resolutions, so please read carefully.
