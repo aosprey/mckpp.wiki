@@ -1,6 +1,6 @@
 # List of MC-KPP output diagnostics
 
-MC-KPP output diagnostics are grouped into two categories: those that vary with depth (called VAROUTS in the code and various namelist options) and those that do not (called SINGOUTS).  All diagnostics can be output as (a) instantaneous values, (b) time means and/or (c) maxima and minima over a specified window.  The output frequencies can vary by diagnostic.  For more information, see the `NAME_OUTPUT` group in NamelistOptions.
+MC-KPP output diagnostics are grouped into two categories: those that vary with depth (called VAROUTS in the code and various namelist options) and those that do not (called SINGOUTS).  All diagnostics can be output as (a) instantaneous values, (b) time means and/or (c) maxima and minima over a specified window.  The output frequencies can vary by diagnostic.  For more information, see the `NAME_OUTPUT` group in [[NamelistOptions]].
 
 These tables list the diagnostics available.  Note that in the MC-KPP namelist, the options for output diagnostics must be specified *in the same order as they are listed here.*  Keep this page available as a reference while you define your experiments.
 
