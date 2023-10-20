@@ -4,7 +4,7 @@ This page describes MetUM-GOML coupled model, which comprises the MetUM Global A
 
 
 | *MetUM-GOML version* | *GA configuration* | *GL configuration* | *MC-KPP version* | *Status* |
-| ----------- -------- | --- -------------- | --- -------------- | ------- -------- | -------- |
+| ------------------- | ----------------- | ----------------- | --------------- | -------- |
 | MetUM-GOML1 | [3.0](http://collab.metoffice.gov.uk/trac/GA/wiki/GADocumentation/GA3.0) | [3.0](http://collab.metoffice.gov.uk/trac/GA/wiki/GADocumentation/GA3.0) | 1.0 | Released |
 | MetUM-GOML2 | [6.0](http://collab.metoffice.gov.uk/trac/GA/wiki/GADocumentation/GA6.0) | [6.0](http://collab.metoffice.gov.uk/trac/GA/wiki/GADocumentation/GA6.0) | 1.1 | Released |
 
@@ -14,7 +14,7 @@ This page describes MetUM-GOML coupled model, which comprises the MetUM Global A
 
 ## Simulations and data
 
-We have put together a list of [wiki:MetUM-GOML/SimulationList MetUM-GOML simulations] performed so far, from which data are available for analysis.  If you are interested in analysing any of these simulations, please contact [mailto:n.p.klingaman@reading.ac.uk Nick Klingaman].  The [wiki:MetUM-GOML/SimulationList simulation list] is also useful for those running new simulations, as you may be able to copy and modify one of the existing simulations to suit your purposes, which will save you a considerable amount of time!
+We have put together a list of [wiki:MetUM-GOML/SimulationList MetUM-GOML simulations] performed so far, from which data are available for analysis.  If you are interested in analysing any of these simulations, please contact XXX.  The [wiki:MetUM-GOML/SimulationList simulation list] is also useful for those running new simulations, as you may be able to copy and modify one of the existing simulations to suit your purposes, which will save you a considerable amount of time!
 
 ## Authorship, citation and acknowledgement policy
 
@@ -24,7 +24,7 @@ Hirons LC, Klingaman NP and Woolnough SJ, 2015: MetUM-GOML1: A near-globally cou
 
 *For proposals*
 
-Please contact [mailto:n.p.klingaman@reading.ac.uk Nick Klingaman] to discuss using MetUM-GOML in a research proposal.  Contacting Nick as soon as possible ensures that he can provide timely advice on experiment design, supercomputing costs, disk space and whether any modifications to the MetUM-GOML model would be required to conduct your experiments.
+Please contact XXX to discuss using MetUM-GOML in a research proposal.  Contacting Nick as soon as possible ensures that he can provide timely advice on experiment design, supercomputing costs, disk space and whether any modifications to the MetUM-GOML model would be required to conduct your experiments.
 
 In your proposal, we require that on first use of the MetUM-GOML name, you refer to the model as:
 

@@ -35,7 +35,7 @@ Cray compiler, default optimization, 64x128 horizontal grid, 30 pressure levels
 
 
 | *Cores* | *MPI tasks* | *OpenMP threads* | *pcols setting* | *Minutes per day* | *Core-minutes per day* |
-| ------- | ---- ------ | ------- -------- | ------ -------- | -------- --- ---- | ------------- --- ---- |
+| ------- | ---------- | --------------- | -------------- | --------------- | -------------------- |
 | 96  | 48 | 2 | 8  | 5.1 | 489.6 |
 | 192 | 48 | 4 | 8  | 2.7 | 518.4 |
 | 192 | 48 | 4 | 32 | 2.6 | 499.2 |

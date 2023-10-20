@@ -14,7 +14,7 @@ Note: All executables are in `/work/n02/n02/pappas/hadgem3-kpp/kpp_executables`
 
 
 | *Name* | *Domain* | *Vn*| *Resolution* | *Setup script* | *Executable* | *Coupling weight* | *Comments* |
-| ------ | -------- | ----| ------------ | ------ ------- | ------------ | --------- ------- | ---------- |
+| ------ | -------- | ----| ------------ | ------------- | ------------ | ---------------- | ---------- |
 | Near-global | To sea-ice edge | 2.0 | N96 (ENDGAME) | setup_hadgem3-kpp_run_vn85_nrglobal_n96e_ocnSclim_ocnTclim.ksh | KPP_ocean.1m.nrglobal.n96e | kpp_cplwght_n96e.5ptblend.nrglobal.nc |
 | Near-global | To sea-ice edge | 1.0 | N96 | setup_hadgem3-kpp_run_vn78_nrglobal_n96_ocnSclim_ocnTclim.ksh | KPP_ocean.1m.nrglobal.n96 | kpp_cplwght_n96.5ptblend.nrglobal.nc |
 | Near-global | To sea-ice edge | 1.0 | N216 | setup_hadgem3-kpp_run_vn78_nrglobal_n216_ocnSclim_ocnTclim.ksh | KPP_ocean.1m.nrglobal.n216 | kpp_cplwght_n216.12ptblend.nrglobal.nc |

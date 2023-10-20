@@ -2,7 +2,7 @@
 *Control simulations*
 
 |= Model =|= Resolution =|= Length =|= Ocean state =|= Activity =|= Suite or Run ID =|= Status =|= Path =|
-|- ----- -|- ---------- -|- ------ -|- ----- ----- -|- -------- -|- ----- -- --- -- -|- ------ -|- ---- -|
+|-------|------------|--------|------------|----------|--------------|--------|------|
 | GOML2 | N96 | 30 yrs | Global observed ocean mean state | A2.3 | xmlol | Finished | /gws/nopw/j04/bobble/metum/climate_n96/xmlol |
 | GOML2 | N216 | 30 yrs | Global observed ocean mean state | A2.3 | xmlok | Finished | /gws/nopw/j04/bobble/metum/climate_n96/xmlok |
 | GOML3 | N96 | 30 yrs | Global observed ocean mean state | A1.3, A2.3 | u-be362 | Finished | /gws/nopw/j04/klingaman/metum/u-be362 |
@@ -11,7 +11,7 @@
 *Gradient experiments*
 
 |= Model =|= Resolution =|= Length =|= Ocean state =|= Activity =|= Suite or Run ID =|= Status =|= Path =|
-|- ----- -|- ---------- -|- ------ -|- ----- ----- -|- -------- -|- ----- -- --- -- -|- ------ -|- ---- -|
+|-------|------------|--------|------------|----------|--------------|--------|------|
 | GOML3 | N96 | 30 yrs | No zonal gradient in Bay of Bengal | A1.3 | u-bi737 | Finished | Archived to tape |
 | GOML3 | N216 | 30 yrs | No zonal gradient in Bay of Bengal | A1.3 | u-bj833 | Finished | /gws/nopw/j04/bobble/metum/climate_n216/u-bj833 |
 | GOML3 | N216 | 30 yrs | No meridional gradient in Bay of Bengal | A1.3 | u-bj841 | Finished | /gws/nopw/j04/bobble/metum/climate_n216/u-bj841 |
@@ -19,7 +19,7 @@
 *Coupled-model bias experiments*
 
 |= Model =|= Resolution =|= Length =|= Ocean state =|= Activity =|= Suite or Run ID =|= Status =|= Path =|
-|- ----- -|- ---------- -|- ------ -|- ----- ----- -|- -------- -|- ----- -- --- -- -|- ------ -|- ---- -|
+|-------|------------|--------|------------|----------|--------------|--------|------|
 | GOML2 | N96 | 30 yrs | Global GC2 N96 ocean mean state | A2.3 | xmloo | Finished | /gws/nopw/j04/bobble/metum/climate_n96/xmloo |
 | GOML2 | N216 | 30 yrs | Global GC2 N216 ocean mean state | A2.3 | xmlop | Finished | /gws/nopw/j04/bobble/metum/climate_n216/xmlop |
 | GOML2 | N96 | 30 yrs | GC2 N96 Atlantic + observed Indian and Pacific | A2.3 | xnlab | Finished | Archived to tape
@@ -37,7 +37,7 @@
 *ENSO and IOD experiments*
 
 |= Model =|= Resolution =|= Length =|= Ocean state =|= Activity =|= Suite or Run ID =|= Status =|= Path =|
-|- ----- -|- ---------- -|- ------ -|- ----- ----- -|- -------- -|- ----- -- --- -- -|- ------ -|- ---- -|
+|-------|------------|--------|------------|----------|--------------|--------|------|
 | GOML3 | N96 | 60 yrs | 3yr obs ENSO cycle on obs mean state | A1.3 | u-bl506 | Finished | /gws/nopw/j04/klingaman/metum/u-bl506 |
 | GOML3 | N216 | 60 yrs | 3yr obs ENSO cycle on obs mean state | A1.3 | u-bl598 | Finished | /gws/nopw/j04/klingaman/metum/u-bl598 |
 | GOML3 | N96 | 60 yrs | 3yr obs IOD cycle on obs mean state | A1.3 | u-bo083 | Finished | /gws/nopw/j04/wcssp_india/users/npklingaman/metum/u-bo083 |

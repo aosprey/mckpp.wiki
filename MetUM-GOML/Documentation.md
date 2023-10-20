@@ -1,6 +1,6 @@
 # Documentation for MetUM-GOML
 
-These pages describe how to setup and run a MetUM-GOML coupled simulation.  These pages are under construction; the instructions are subject to change.  Please refer back to these pages regularly, as the MetUM-GOML model is under construction and may change without notice.  Only basic instructions are included here.  If you want to do something more complex, you should contact [mailto:n.p.klingaman@reading.ac.uk Nick Klingaman].
+These pages describe how to setup and run a MetUM-GOML coupled simulation.  These pages are under construction; the instructions are subject to change.  Please refer back to these pages regularly, as the MetUM-GOML model is under construction and may change without notice.  Only basic instructions are included here.  If you want to do something more complex, you should contact XXX.
 
 Other useful pages:
  * NamelistOptions - A complete list of MC-KPP namelist options with accompanying descriptions
@@ -19,7 +19,7 @@ We have example MetUM-GOML UMUI jobs available on puma for certain versions and 
 
 
 | Job ID | MetUM-GOML version | MetUM GA version | UM version | Resolution | Owner | Comments |
-| --- -- | ---------- ------- | ----- -- ------- | -- ------- | ---------- | ----- | -------- |
+| ----- | ----------------- | -------------- | --------- | ---------- | ----- | -------- |
 | xjgxg  | 1.0 | 3.0 | 7.8 | N96L85 | swr05npk (Nick) | Set for six-month runs |
 | xjgxh  | 1.0 | 3.0 | 7.8 | N216L85 | swr05npk (Nick) | Set for six-month runs |
 | xjhwb  | 1.0 | 3.0 | 7.8 | N216L85 | swr05npk (Nick) | Better suited for climate jobs than xjgxh |
@@ -30,7 +30,7 @@ We also have example MetUM-GA jobs with scientific settings that are identical t
 
 
 | Job ID | MetUM GA version | UM version | Resolution | Owner | Comments |
-| --- -- | ----- -- ------- | -- ------- | ---------- | ----- | -------- |
+| ----- | -------------- | --------- | ---------- | ----- | -------- |
 | xilam  | 3.0 | 7.8 | N96L85 | l.c.hirons (Linda) | Companion for MetUM-GOML1 N96L85 |
 | xjhwe  | 3.0 | 7.8 | N216L85 | swr05npk (Nick) | Companion for MetUM-GOML1 N216L85 |
 

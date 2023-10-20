@@ -39,7 +39,7 @@ The numbers of horizontal and vertical points in the model are specified at comp
 
 
 | *Build configuration* | *Description* |
-| ------ -------------- | ------------- |
+| -------------------- | ------------- |
 | `#ifdef CFS` | Supports the NCEP Coupled Forecasting System |
 | `#ifdef OASIS2` | Supports HadAM3 (MetUM with "old dynamics") for HadKPP |
 | `#ifdef OASIS3` | Supports MetUM (MetUM with "new dynamics" and EndGAME) for [wiki:MetUM-GOML MetUM-GOML] |
@@ -56,7 +56,7 @@ MC-KPP is compiled using a Makefile.  Several example Makefiles are provided for
 
 
 | *Makefile* | *Platform* | *Operating System* | *Compiler* | *Comments* |
-| ---------- | ---------- | ---------- ------- | ---------- | ---------- |
+| ---------- | ---------- | ----------------- | ---------- | ---------- |
 | `Makefile.linux_cray` | ARCHER XC30 | Linux | Cray | See [ARCHER-specific](#ARCHER) compilation instructions below |
 | `Makefile.linux_gfortran` | Most Linux desktops and laptops | Linux | GFortran (part of GNU GCC) | |
 | `Makefile.linux_gfortran_reading` | University of Reading Linux servers | Linux | GFortran | |
@@ -91,7 +91,7 @@ When you have found, or edited, the correct Makefile for your system, you are re
 
 
 | *Build target* | *Description* |
-| ------ ------- | ------------- |
+| ------------- | ------------- |
 | `forced` | Forced mode (data atmosphere) |
 | `cfs_coupled` | Coupled to the NCEP Coupled Forecast System |
 | `oasis2_coupled` | Coupled to OASIS 2.4.5 (for MetUM with "old dynamics", such as HadAM3) |
@@ -112,7 +112,7 @@ Your executable will be built in the same directory as the source code; it will 
 
 ## Platform-specific compilation instructions
 
-## ARCHER == <a id="ARCHER"></a>
+## ARCHER  <a id="ARCHER"></a>
 
 On ARCHER, you need to load the same compilation environment (modules) used to compile the Unified Model, or else MC-KPP will fail to build and link correctly.  Before you compile the model, run the following commands from your terminal:
 

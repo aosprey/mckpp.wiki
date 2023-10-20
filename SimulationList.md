@@ -8,7 +8,7 @@ Note: All simulations use standard entrainment.
 
 
 | UM run ID | Description | Resolution | Coupled? | Coupling region or SST | Length | Where? | Path | Comments |
-| -- --- -- | ----------- | ---------- | -------- | -------- ------ -- --- | ------ | ------ | ---- | -------- |
+| ------- | ----------- | ---------- | -------- | ------------------- | ------ | ------ | ---- | -------- |
 | xilai | Future Wx coupled 1 | N96 | Yes | To sea-ice edge | 45 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilai |  |
 | xilaj | Future Wx coupled 2 | N96 | Yes | To sea-ice edge | 25 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilaj |  |
 | xilak | Future Wx coupled 3 | N96 | Yes | To sea-ice edge | 25 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilak |  |
@@ -27,7 +27,7 @@ Note: After year l0, simulations are restarted from i0 under a different identif
 
 
 | UM run ID | Description | Resolution | Coupled? | Coupling region or SST | Length | Where? | Path | Comments |
-| -- --- -- | ----------- | ---------- | -------- | -------- ------ -- --- | ------ | ------ | ---- | -------- |
+| ------- | ----------- | ---------- | -------- | ------------------- | ------ | ------ | ---- | -------- |
 | xjhwb | Future Wx coupled 1 | N216 | Yes | To sea-ice edge | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwb | Continued in xjhwk  |
 | xjhwc | Future Wx coupled 2 | N216 | Yes | To sea-ice edge | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwc | Continued in xjhwl  |
 | xjhwd | Future Wx coupled 3 | N216 | Yes | To sea-ice edge | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwd | Continued in xjhwm  |
@@ -42,7 +42,7 @@ Note: After year l0, simulations are restarted from i0 under a different identif
 
 
 | UM run ID | Description | Resolution | Coupled? | Coupling region or SST | Length | Where? | Path | Comments |
-| -- --- -- | ----------- | ---------- | -------- | -------- ------ -- --- | ------ | ------ | ---- | -------- |
+| ------- | ----------- | ---------- | -------- | ------------------- | ------ | ------ | ---- | -------- |
 | xihvm | Tropics-only | N96 | Yes | 30N-30S only | 25 years | Reading | /home/ss901165/um_output6/xihvm | 1.5x entrainment |
 | xihvd | Coupled 50N-50S | N96 | Yes | 50N-50S only | 60 years | Reading | /home/ss901165/um_output6/xihvd | 1.5x entrainment |
 | xihvx | 31-day SST 50N-50S | N96 | No | 31-day SST from xihvd | 29 years | Reading | /home/ss901165/um_output6/xihvx | 1.5x entrainment |

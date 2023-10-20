@@ -1,6 +1,6 @@
 # List of MetUM-GOML simulations
 
-This page lists [wiki:MetUM-GOML MetUM-GOML] simulations performed so far.  Some simulations have data available that you are welcome to analyse, although please contact [mailto:n.p.klingaman@rading.ac.uk Nick Klingaman] first to avoid duplication of effort.
+This page lists [wiki:MetUM-GOML MetUM-GOML] simulations performed so far.  Some simulations have data available that you are welcome to analyse, although please contact XXX first to avoid duplication of effort.
 
 All simulations use MetUM GA3 atmosphere and MC-KPP version 1.0.
 
@@ -9,14 +9,14 @@ Jump to a category of simulation:
  * [Future Weather N216](#FW216) - Present-day simulations and N216 (~60km) horizontal resolution.
  * [1.5x entrainment simulations](#highent) - Simulations that Nick has run with increased entrainment and regional coupling.
 
-## Future Weather N96 simulations == <a id="FW96"></a>
+## Future Weather N96 simulations  <a id="FW96"></a>
 
 _Note_: All simulations use standard entrainment.<br />
 _Note_: 1, 2 and 3 refer to ensemble members; simulations are identical except for initial conditions.
 
 
 | *UM run ID* | *Description* | *Resolution* | *Coupled?* | *Coupling region or SST* | *Length* | *Where?* | *Path* | *Comments* |
-| --- --- --- | ------------- | ------------ | ---------- | --------- ------ -- ---- | -------- | -------- | ------ | ---------- |
+| --------- | ------------- | ------------ | ---------- | --------------------- | -------- | -------- | ------ | ---------- |
 | xilah | Future Wx relaxation | N96 | Yes | To sea-ice edge | 10 years | Not available | Not available | With 15-day relaxation on ocean T and S |
 | xilai | Future Wx coupled 1 | N96 | Yes | To sea-ice edge | 45 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilai | Uses corrections from xilah |
 | xilaj | Future Wx coupled 2 | N96 | Yes | To sea-ice edge | 25 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilaj | Uses corrections from xilah |
@@ -28,7 +28,7 @@ _Note_: 1, 2 and 3 refer to ensemble members; simulations are identical except f
 | xilat | Future Wx vary SST 2 | N96 | No | 31-day SSTs from xilaj | 25 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilat | |
 | xilau | Future Wx vary SST 3 | N96 | No | 31-day SSTs from xilak | 25 years | ARCHER RDF | /nerc/n02/n02/lhirons/xilau | |
 
-## Future Weather N216 simulations == <a id="FW216"></a>
+## Future Weather N216 simulations  <a id="FW216"></a>
 
 _Note_: All simulations use standard entrainment.<br />
 _Note_: After year l0, simulations are restarted from i0 under a different identifier; see comments.  Replace run identifier in path to find data.<br />
@@ -36,7 +36,7 @@ _Note_: 1, 2 and 3 refer to ensemble members; simulations are identical except f
 
 
 | *UM run ID* | *Description* | *Resolution* | *Coupled?* | *Coupling region or SST* | *Length* | *Where?* | *Path* | *Comments* |
-| --- --- --- | ------------- | ------------ | ---------- | --------- ------ -- ---- | -------- | -------- | ------ | ---------- |
+| --------- | ------------- | ------------ | ---------- | --------------------- | -------- | -------- | ------ | ---------- |
 | xjhwa | Future Wx relaxation | N216 | Yes | To sea-ice edge | 10 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwa | 15-day relaxation on ocean T and S |
 | xjhwb | Future Wx coupled 1 | N216 | Yes | To sea-ice edge | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwb | Continued in xjhwk, uses corrections from xjhwa  |
 | xjhwc | Future Wx coupled 2 | N216 | Yes | To sea-ice edge | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwc | Continued in xjhwl, uses corrections from xjhwa  |
@@ -48,11 +48,11 @@ _Note_: 1, 2 and 3 refer to ensemble members; simulations are identical except f
 | xjhwi | Future Wx clim SST 2 | N216 | No | Clim SSTs from xjhw[b,c,d] | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwi | Continued in xjhwr, clim SSTs from years 3-22 of each run |
 | xjhwj | Future Wx clim SST 3 | N216 | No | Clim SSTs from xjhw[b,c,d] | 22 years | JASMIN | /group_workspaces/jasmin/futureweather/xjhwj | Continued in xjhws, clim SSTs from years 3-22 of each run |
 
-## 1.5x entrainment experiments == <a id="highent"></a>
+## 1.5x entrainment experiments  <a id="highent"></a>
 
 
 | *UM run ID* | *Description* | *Resolution* | *Coupled?* | *Coupling region or SST* | *Length* | *Where?* | *Path* | *Comments* |
-| --- --- --- | ------------- | ------------ | ---------- | --------- ------ -- ---- | -------- | -------- | ------ | ---------- |
+| --------- | ------------- | ------------ | ---------- | --------------------- | -------- | -------- | ------ | ---------- |
 | xihvl | Tropics-only relaxation | N96 | Yes | 30N-30S only | 10 years | Archer RDF | /work/n02/n02/pappas/xihvl | 1.5x entrainment, 15-day relaxation on ocean T and S |
 | xihvm | Tropics-only | N96 | Yes | 30N-30S only | 25 years | Reading | /home/ss901165/um_output6/xihvm | 1.5x entrainment, uses corrections from xihvl  |
 | xihvc | 50N-50S relaxation | N96 | Yes | 50N-50S only | 10 years | Archer RDF | /work/n02/n02/pappas/xihvc | 1.5x entrainment, 15-day relaxation on ocean T and S |

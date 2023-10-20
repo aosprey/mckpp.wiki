@@ -19,7 +19,7 @@ The strongly constrained flux correction simulations:
 
 
 | *Experiment ID* | *UMUI runid* | *Coupled?, SSTs* | *Horizontal resolution* | *Details* | *Run length (yrs)* |
-| ----------- --- | ----- ------ | ---------- ----- | ----------- ----------- | --------- | ---- ------ ------ |
+| -------------- | ----------- | --------------- | ---------------------- | --------- | ---------------- |
 | K-O-RLX-N96 | xilah | Yes | N96 (~135 km) | 15-day interactive relaxation on T and S towards observations (Met Office Ocean analysis; _Smith and Murphey 2007_) | 10 |
 | K-O-RLX-N216 | xjhwa | Yes | N216 (~60km) | 15-day interactive relaxation on T and S towards observations (Met Office Ocean analysis; _Smith and Murphey 2007_) | 10 |
 
@@ -31,7 +31,7 @@ The table below details the Future Weather Simulations. All coupled simulations 
 
 
 | *Experiment ID* | *UMUI runid* | *Coupled?, SSTs* | *Horizontal resolution* | *Initialised 1st Jan* | *Run length (yrs)* |
-| ----------- --- | ----- ------ | ---------- ----- | ----------- ----------- | ------------ --- ---- | ---- ------ ------ |
+| -------------- | ----------- | --------------- | ---------------------- | ------------------- | ---------------- |
 | K-O-E1-N96 | xilai | Yes | N96 | Year 10 of K-O-RLX-N96 | 45 |
 | K-O-E2-N96 | xilaj | Yes | N96 | Year 9 of K-O-RLX-N96 | 25 |
 | K-O-E3-N96 | xilak | Yes | N96 | Year 8 of K-O-RLX-N96 | 25 |

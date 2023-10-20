@@ -14,7 +14,7 @@ Please note that MC-KPP *will not work* with MetUM versions other than those lis
 
 
 | *MetUM version* | *Recommended GA version* | *Coupler version* | *Horizontal resolutions* | *Control simulations?* |
-| ------ -------- | ------------ -- -------- | -------- -------- | ----------- ------------ | -------- ------------- |
+| -------------- | ---------------------- | ---------------- | ----------------------- | --------------------- |
 | 7.3 | GA 1.0 | OASIS 3.2.5 | N96, N216, N512 | No |
 | 7.4 | GA 2.0 | OASIS 3.2.5 | N96, N216, N512 | No |
 | 7.8 | GA 3.0 | OASIS 3.2.5 | N96, N216, N512 | Yes (N96 and N216 only) |
@@ -28,7 +28,7 @@ We plan to support the following versions
 
 
 | *MetUM version* | *Recommended GA version* | *Coupler version* | *Horizontal resolutions* | *Estimated date* |
-| ------ -------- | ------------ -- -------- | -------- -------- | ----------- ------------ | ---------- ----- |
+| -------------- | ---------------------- | ---------------- | ----------------------- | --------------- |
 | 10.4 | GA7 | OASIS3-MCT 3.x | N96, N216 | 2018 |
 
 
